@@ -97,7 +97,10 @@ var Teams = (function () {
     return function (line) {
       var f = line.split('|'), w = women && f[0].charAt(0) === 'w', names = f[4] ? f[4].split(',') : [f[3]];
       var name = w ? f[3] + ' Women' : f[3];
-      return [f[2] || f[3].slice(0, 3).toUpperCase(), name, names.join(','), names.filter(function (n) { return / /.test(n); }).join(','), null, f[1], w ? 'w' : f[0], w];
+      var full = names.filter(function (n) { return / /.test(n); });
+      // "Women's Friendly: Northern Ireland v Wales" uses neither "Northern Ireland Women" nor "N Ireland".
+      if (w && names.indexOf(f[3]) < 0) full.push(f[3]);
+      return [f[2] || f[3].slice(0, 3).toUpperCase(), name, names.join(','), full.join(','), null, f[1], w ? 'w' : f[0], w];
     };
   }
   DATA.soccer = SOCCER_CLUBS.map(soccerRow(false));

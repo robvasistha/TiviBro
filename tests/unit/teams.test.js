@@ -472,6 +472,19 @@ Teams.follow('ncaab:msu', false);
   ok('nations: a football word and two sides', so('International Friendly: England v Germany') === [eng, ger].sort().join(','), so('International Friendly: England v Germany'));
   ok('nations: not rugby or cricket', so('Six Nations: England v Wales') === '' && so('England v Germany', 'Rugby Union') === '' && so('England v Germany') === '');
   ok('nations: a women\'s match is the women\'s side', so('Women\'s Friendly: England Women v Germany Women').split(',').indexOf(engW) >= 0 && so('Women\'s Friendly: England Women v Germany Women').split(',').indexOf(eng) < 0, so('Women\'s Friendly: England Women v Germany Women'));
+  // The competition can say Women's once, with just the country names on either side.
+  const women = name => all.find(x => x.league === 'nations' && x.name === name + ' Women');
+  for (const country of ['Northern Ireland', 'United States', 'Central African Republic', 'Dominican Republic']) {
+    const expected = ids([women(country), women('Wales')]);
+    for (const title of [`Women's Friendly: ${country} v Wales`, `Women's Friendly: Wales v ${country}`]) {
+      const actual = so(title);
+      ok('nations: only the two women\'s sides in ' + title, actual === expected, actual);
+    }
+  }
+  const nirWales = ids([women('Northern Ireland'), women('Wales')]);
+  ok('nations: the channel can identify a women\'s fixture', so('Northern Ireland v Wales', "Women's Football") === nirWales);
+  ok('nations: short and explicit names still match', so("Women's Friendly: N Ireland v Wales") === nirWales &&
+    so('Friendly: Northern Ireland Women v Wales Women') === nirWales);
   ok('nations: Northern Ireland isn\'t Ireland', so('World Cup Qualifier: Northern Ireland v Wales').split(',').length === 2 && so('World Cup Qualifier: Northern Ireland v Wales').indexOf(Teams.all().find(x => x.name === 'Republic of Ireland').id) < 0, so('World Cup Qualifier: Northern Ireland v Wales'));
   for (const [a, b] of [['Guinea-Bissau', 'Guinea'], ['Congo DR', 'Congo'], ['Guinea-Bissau', 'Nigeria'], ['Congo DR', 'Nigeria'], ['Guinea-Bissau', 'Equatorial Guinea']]) {
     const expected = [a, b].map(name => all.find(x => x.league === 'nations' && x.name === name).id).sort().join(',');

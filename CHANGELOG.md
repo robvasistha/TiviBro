@@ -4,6 +4,8 @@
 
 <!-- Start each headline with where it applies: [All], [LG webOS], [Android TV], [Phone app] or [Website].  The release notes group by it. -->
 
+- **[All] My teams finds both sides in more women's international matches.**  When the guide says "Women's Friendly: Northern Ireland v Wales", My teams now recognises Northern Ireland as well as Wales.
+
 ## 0.6.0 (alpha 394, 2027-01-01)
 
 Pre-release: expect rough edges, and keep a backup before installing.
