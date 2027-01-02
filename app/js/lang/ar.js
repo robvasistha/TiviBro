@@ -5965,5 +5965,8 @@ I18n.add('ar', {
   "Shelf hidden.  Arrange home shelves brings it back.": "تم إخفاء الرف.  ترتيب رفوف الرئيسية يعيده.",
   "TiviBro comes up by itself when you wake the box with the remote, over the home screen.  The same Display over other apps permission as above.": "يفتح TiviBro من تلقاء نفسه فوق الشاشة الرئيسية عند إيقاظ الجهاز بجهاز التحكم.  نفس إذن العرض فوق التطبيقات الأخرى كما في الأعلى.",
   "Not in this season's lists": "غير مدرج في قوائم هذا الموسم",
-  "Soccer club #{x}": "نادي كرة القدم رقم {x}"
+  "Soccer club #{x}": "نادي كرة القدم رقم {x}",
+  "Football": "كرة القدم",
+  "Replace 'Soccer' with 'Football'": "استبدال «Soccer» بكلمة «Football»",
+  "Changes the name of the sport throughout TiviBro's English menus.  Your teams, competitions and programme guide remain unchanged.": "يغيّر اسم الرياضة في جميع قوائم TiviBro باللغة الإنجليزية.  تبقى فرقك والبطولات ودليل البرامج كما هي."
 });

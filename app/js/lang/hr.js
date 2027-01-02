@@ -5965,5 +5965,8 @@ I18n.add('hr', {
   "Shelf hidden.  Arrange home shelves brings it back.": "Polica je skrivena.  Posloži police početne vraća je.",
   "TiviBro comes up by itself when you wake the box with the remote, over the home screen.  The same Display over other apps permission as above.": "TiviBro se sam otvara preko početnog zaslona kad probudite uređaj daljinskim.  Ista dozvola Prikaz preko drugih aplikacija kao gore.",
   "Not in this season's lists": "Nije na popisima za ovu sezonu",
-  "Soccer club #{x}": "Nogometni klub br. {x}"
+  "Soccer club #{x}": "Nogometni klub br. {x}",
+  "Football": "Nogomet",
+  "Replace 'Soccer' with 'Football'": "Zamijeni „Soccer” s „Football”",
+  "Changes the name of the sport throughout TiviBro's English menus.  Your teams, competitions and programme guide remain unchanged.": "Mijenja naziv sporta u svim izbornicima aplikacije TiviBro na engleskom jeziku.  Tvoje momčadi, natjecanja i programski vodič ostaju isti."
 });

@@ -5965,5 +5965,8 @@ I18n.add('uk', {
   "Shelf hidden.  Arrange home shelves brings it back.": "Полицю сховано.  Упорядкувати полиці головної поверне її.",
   "TiviBro comes up by itself when you wake the box with the remote, over the home screen.  The same Display over other apps permission as above.": "TiviBro відкривається сам поверх головного екрана, коли ви будите приставку пультом.  Той самий дозвіл Поверх інших застосунків, що й вище.",
   "Not in this season's lists": "Немає в списках цього сезону",
-  "Soccer club #{x}": "Футбольний клуб № {x}"
+  "Soccer club #{x}": "Футбольний клуб № {x}",
+  "Football": "Футбол",
+  "Replace 'Soccer' with 'Football'": "Замінити «Soccer» на «Football»",
+  "Changes the name of the sport throughout TiviBro's English menus.  Your teams, competitions and programme guide remain unchanged.": "Змінює назву виду спорту в усіх англомовних меню TiviBro.  Ваші команди, змагання й телепрограма залишаються без змін."
 });

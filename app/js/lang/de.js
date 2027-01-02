@@ -5979,5 +5979,8 @@ I18n.add('de', {
   "Shelf hidden.  Arrange home shelves brings it back.": "Regal ausgeblendet.  Mit Startseiten-Regale anordnen kommt es zurück.",
   "TiviBro comes up by itself when you wake the box with the remote, over the home screen.  The same Display over other apps permission as above.": "TiviBro startet von selbst über dem Startbildschirm, wenn du die Box mit der Fernbedienung weckst.  Dieselbe Berechtigung Über anderen Apps einblenden wie oben.",
   "Not in this season's lists": "Diese Saison nicht gelistet",
-  "Soccer club #{x}": "Fußballverein Nr. {x}"
+  "Soccer club #{x}": "Fußballverein Nr. {x}",
+  "Football": "Fußball",
+  "Replace 'Soccer' with 'Football'": "„Soccer“ durch „Football“ ersetzen",
+  "Changes the name of the sport throughout TiviBro's English menus.  Your teams, competitions and programme guide remain unchanged.": "Ändert den Namen der Sportart in allen englischen Menüs von TiviBro.  Deine Teams, Wettbewerbe und der Programmführer bleiben unverändert."
 });
